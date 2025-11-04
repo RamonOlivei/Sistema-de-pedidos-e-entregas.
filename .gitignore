@@ -1,0 +1,15 @@
+# Ambiente Virtual
+venv/
+.venv/
+
+# Arquivos do Python
+__pycache__/
+*.pyc
+
+# Banco de Dados
+db.sqlite3
+*.sqlite3
+
+# Arquivos de Configuração Sensíveis (se você tiver)
+.env
+config/local_settings.py
